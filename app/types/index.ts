@@ -16,3 +16,13 @@ export interface StateTransitionResponse {
   toState: string;
   changedAt: string;
 }
+
+export interface AuthRequest {
+  email: string;
+  password: string;
+}
+
+export interface AuthResponse {
+  token: string;
+}
+
